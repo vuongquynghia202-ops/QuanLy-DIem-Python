@@ -1,4 +1,3 @@
-# QuanLy-DIem-Python
 QuanLyDiem_Python
 Ung dung dong lenh viet bang Python giup doc danh sach diem cua sinh vien tu tep CSV, tinh diem trung binh, xep loai hoc luc, tim sinh vien co diem cao nhat va xuat bao cao thong ke.
 Yeu cau moi truong
